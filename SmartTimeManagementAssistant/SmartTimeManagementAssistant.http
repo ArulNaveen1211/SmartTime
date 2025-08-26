@@ -1,0 +1,6 @@
+@SmartTimeManagementAssistant_HostAddress = http://localhost:5027
+
+GET {{SmartTimeManagementAssistant_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,135 @@
+name: dockercompose8220601365288649810
+services:
+  mysql-db:
+    container_name: mysql-container
+    environment:
+      MYSQL_DATABASE: TimeManagementDB
+      MYSQL_ROOT_PASSWORD: "12345"
+    image: mysql:8.0
+    networks:
+      testnetwork: null
+    ports:
+      - mode: ingress
+        target: 3306
+        published: "3307"
+        protocol: tcp
+    restart: always
+    volumes:
+      - type: volume
+        source: mysqlvolume
+        target: /var/lib/mysql
+        volume: {}
+  shippingservice:
+    build:
+      context: D:\L1 core topics\Docker\SmartTimeManagementAssistant\SmartTimeManagementAssistant
+      dockerfile: Dockerfile
+      args:
+        BUILD_CONFIGURATION: Debug
+        LAUNCHING_FROM_VS: "true"
+      labels:
+        com.microsoft.created-by: visual-studio
+        com.microsoft.visual-studio.project-name: SmartTimeManagementAssistant
+      target: base
+    container_name: aspnet-container
+    depends_on:
+      mysql-db:
+        condition: service_started
+        required: true
+    entrypoint:
+      - dotnet
+      - --roll-forward
+      - Major
+      - /VSTools/DistrolessHelper/DistrolessHelper.dll
+      - --wait
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_LOGGING__CONSOLE__DISABLECOLORS: "true"
+      ASPNETCORE_URLS: http://+:5128
+      ConnectionStrings__DefaultConnection: Server=mysql-db;Database=TimeManagementDB;User=root;Password=12345;Port=3306
+      DOTNET_USE_POLLING_FILE_WATCHER: "1"
+      NUGET_FALLBACK_PACKAGES: /.nuget/fallbackpackages
+    image: shippingservice:dev
+    labels:
+      com.microsoft.visualstudio.debuggee.arguments: ' --additionalProbingPath /.nuget/packages --additionalProbingPath /.nuget/fallbackpackages  "/app/bin/Debug/net8.0/SmartTimeManagementAssistant.dll"'
+      com.microsoft.visualstudio.debuggee.killprogram: dotnet --roll-forward Major /VSTools/DistrolessHelper/DistrolessHelper.dll --stop dotnet
+      com.microsoft.visualstudio.debuggee.program: dotnet
+      com.microsoft.visualstudio.debuggee.workingdirectory: /app
+    networks:
+      testnetwork: null
+    ports:
+      - mode: ingress
+        target: 5128
+        published: "5128"
+        protocol: tcp
+    restart: on-failure
+    tty: true
+    volumes:
+      - type: bind
+        source: D:\L1 core topics\Docker\SmartTimeManagementAssistant\SmartTimeManagementAssistant
+        target: /app
+        bind:
+          create_host_path: true
+      - type: bind
+        source: D:\L1 core topics\Docker\SmartTimeManagementAssistant\SmartTimeManagementAssistant
+        target: /src
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\arul.arulthomas\vsdbg\vs2017u5
+        target: /remote_debugger
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\arul.arulthomas\.nuget\packages
+        target: /.nuget/packages
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Program Files (x86)\Microsoft Visual Studio\Shared\NuGetPackages
+        target: /.nuget/fallbackpackages
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\arul.arulthomas\AppData\Roaming\ASP.NET\Https
+        target: /root/.aspnet/https
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\arul.arulthomas\AppData\Roaming\ASP.NET\Https
+        target: /home/app/.aspnet/https
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\arul.arulthomas\AppData\Roaming\Microsoft\UserSecrets
+        target: /root/.microsoft/usersecrets
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\arul.arulthomas\AppData\Roaming\Microsoft\UserSecrets
+        target: /home/app/.microsoft/usersecrets
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Program Files\Microsoft Visual Studio\2022\Professional\MSBuild\Sdks\Microsoft.Docker.Sdk\tools\linux-x64\net8.0
+        target: /VSTools
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Program Files\Microsoft Visual Studio\2022\Professional\Common7\IDE\CommonExtensions\Microsoft\HotReload
+        target: /HotReloadAgent
+        read_only: true
+        bind:
+          create_host_path: true
+networks:
+  testnetwork:
+    name: dockercompose8220601365288649810_testnetwork
+volumes:
+  mysqlvolume:
+    name: dockercompose8220601365288649810_mysqlvolume

@@ -1,0 +1,48 @@
+name: dockercompose8220601365288649810
+services:
+  mysql-db:
+    container_name: mysql-container
+    environment:
+      MYSQL_DATABASE: TimeManagementDB
+      MYSQL_ROOT_PASSWORD: "12345"
+    image: mysql:8.0
+    networks:
+      testnetwork: null
+    ports:
+      - mode: ingress
+        target: 3306
+        published: "3307"
+        protocol: tcp
+    restart: always
+    volumes:
+      - type: volume
+        source: mysqlvolume
+        target: /var/lib/mysql
+        volume: {}
+  shippingservice:
+    build:
+      context: D:\L1 core topics\Docker\SmartTimeManagementAssistant\SmartTimeManagementAssistant
+      dockerfile: Dockerfile
+    container_name: aspnet-container
+    depends_on:
+      mysql-db:
+        condition: service_started
+        required: true
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_URLS: http://+:5128
+      ConnectionStrings__DefaultConnection: Server=127.0.0.1;Database=TimeManagementDB;User=root;Password=Admin@123;Port=3306
+    networks:
+      testnetwork: null
+    ports:
+      - mode: ingress
+        target: 5128
+        published: "5128"
+        protocol: tcp
+    restart: on-failure
+networks:
+  testnetwork:
+    name: dockercompose8220601365288649810_testnetwork
+volumes:
+  mysqlvolume:
+    name: dockercompose8220601365288649810_mysqlvolume

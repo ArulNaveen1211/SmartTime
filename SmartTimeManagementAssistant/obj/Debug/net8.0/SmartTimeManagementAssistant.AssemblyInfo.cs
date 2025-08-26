@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SmartTimeManagementAssistant")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5cae18f6b388ce23a20bf1d025c98298802bbc1a")]
 [assembly: System.Reflection.AssemblyProductAttribute("SmartTimeManagementAssistant")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SmartTimeManagementAssistant")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

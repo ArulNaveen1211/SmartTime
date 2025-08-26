@@ -3,6 +3,9 @@
   "WorkspaceRootPath": "D:\\L1 core topics\\Docker\\SmartTimeManagementAssistant\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{E4E7BBC1-AD06-4A9E-BD49-8615B0CA3CE0}|..\\TestProject1\\TestProject1.csproj|d:\\l1 core topics\\docker\\testproject1\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|d:\\l1 core topics\\docker\\smarttimemanagementassistant\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
@@ -50,7 +53,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -62,7 +65,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\L1 core topics\\Docker\\TestProject1\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "..\\TestProject1\\UnitTest1.cs",
+              "ToolTip": "D:\\L1 core topics\\Docker\\TestProject1\\UnitTest1.cs",
+              "RelativeToolTip": "..\\TestProject1\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T10:57:12.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "launchSettings.json",
               "DocumentMoniker": "D:\\L1 core topics\\Docker\\SmartTimeManagementAssistant\\launchSettings.json",
               "RelativeDocumentMoniker": "launchSettings.json",
@@ -70,11 +86,12 @@
               "RelativeToolTip": "launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-19T11:53:42.123Z"
+              "WhenOpened": "2025-08-19T11:53:42.123Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "docker-compose.yml",
               "DocumentMoniker": "D:\\L1 core topics\\Docker\\SmartTimeManagementAssistant\\docker-compose.yml",
               "RelativeDocumentMoniker": "docker-compose.yml",
@@ -87,7 +104,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "Dockerfile",
               "DocumentMoniker": "D:\\L1 core topics\\Docker\\SmartTimeManagementAssistant\\SmartTimeManagementAssistant\\Dockerfile",
               "RelativeDocumentMoniker": "SmartTimeManagementAssistant\\Dockerfile",
@@ -95,11 +112,12 @@
               "RelativeToolTip": "SmartTimeManagementAssistant\\Dockerfile",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-08-19T10:33:52.63Z"
+              "WhenOpened": "2025-08-19T10:33:52.63Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\L1 core topics\\Docker\\SmartTimeManagementAssistant\\SmartTimeManagementAssistant\\appsettings.json",
               "RelativeDocumentMoniker": "SmartTimeManagementAssistant\\appsettings.json",
@@ -107,11 +125,12 @@
               "RelativeToolTip": "SmartTimeManagementAssistant\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-19T09:56:47.298Z"
+              "WhenOpened": "2025-08-19T09:56:47.298Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "D:\\L1 core topics\\Docker\\SmartTimeManagementAssistant\\SmartTimeManagementAssistant\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "SmartTimeManagementAssistant\\Data\\AppDbContext.cs",
@@ -119,11 +138,12 @@
               "RelativeToolTip": "SmartTimeManagementAssistant\\Data\\AppDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T09:41:20.572Z"
+              "WhenOpened": "2025-08-19T09:41:20.572Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\L1 core topics\\Docker\\SmartTimeManagementAssistant\\SmartTimeManagementAssistant\\Program.cs",
               "RelativeDocumentMoniker": "SmartTimeManagementAssistant\\Program.cs",
@@ -131,11 +151,12 @@
               "RelativeToolTip": "SmartTimeManagementAssistant\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T09:56:39.041Z"
+              "WhenOpened": "2025-08-19T09:56:39.041Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "launchSettings.json",
               "DocumentMoniker": "D:\\L1 core topics\\Docker\\SmartTimeManagementAssistant\\SmartTimeManagementAssistant\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "SmartTimeManagementAssistant\\Properties\\launchSettings.json",
@@ -143,11 +164,12 @@
               "RelativeToolTip": "SmartTimeManagementAssistant\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-19T10:29:53.302Z"
+              "WhenOpened": "2025-08-19T10:29:53.302Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "TimeManagement.cs",
               "DocumentMoniker": "D:\\L1 core topics\\Docker\\SmartTimeManagementAssistant\\SmartTimeManagementAssistant\\Model\\TimeManagement.cs",
               "RelativeDocumentMoniker": "SmartTimeManagementAssistant\\Model\\TimeManagement.cs",
@@ -160,19 +182,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "TimeManagementsController.cs",
               "DocumentMoniker": "D:\\L1 core topics\\Docker\\SmartTimeManagementAssistant\\SmartTimeManagementAssistant\\Controllers\\TimeManagementsController.cs",
               "RelativeDocumentMoniker": "SmartTimeManagementAssistant\\Controllers\\TimeManagementsController.cs",
               "ToolTip": "D:\\L1 core topics\\Docker\\SmartTimeManagementAssistant\\SmartTimeManagementAssistant\\Controllers\\TimeManagementsController.cs",
               "RelativeToolTip": "SmartTimeManagementAssistant\\Controllers\\TimeManagementsController.cs",
-              "ViewState": "AgIAAGcAAAAAAAAAAAAAAEYAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAGQAAAAAAAAAAIBJwEYAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T10:26:32.508Z"
+              "WhenOpened": "2025-08-19T10:26:32.508Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "SmartTimeManagementAssistant.csproj",
               "DocumentMoniker": "D:\\L1 core topics\\Docker\\SmartTimeManagementAssistant\\SmartTimeManagementAssistant\\SmartTimeManagementAssistant.csproj",
               "RelativeDocumentMoniker": "SmartTimeManagementAssistant\\SmartTimeManagementAssistant.csproj",
@@ -180,7 +203,8 @@
               "RelativeToolTip": "SmartTimeManagementAssistant\\SmartTimeManagementAssistant.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-19T10:25:13.074Z"
+              "WhenOpened": "2025-08-19T10:25:13.074Z",
+              "EditorCaption": ""
             }
           ]
         }
